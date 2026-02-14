@@ -1,0 +1,12 @@
+{
+  "block.carrion.carrion_bone_block": "Carrion Bone Block",
+  "block.carrion.carrion_flesh": "Carrion Flesh",
+  "block.carrion.carrion_lantern": "Carrion Lantern",
+  "item.carrion.carrion_bone": "Carrion Bone",
+  "item.carrion.carrion_cleaver": "Carrion Cleaver",
+  "item.carrion.carrion_cleaver.ability.false": "× Breaks Blocks",
+  "item.carrion.carrion_cleaver.ability.true": "✔ Breaks Blocks",
+  "item.carrion.carrion_ingot": "Carrion Ingot",
+  "item.carrion.carrion_scythe": "Carrion Scythe",
+  "itemGroup.carrion": "Carrion"
+}

@@ -1,0 +1,40 @@
+{
+     "schemaVersion": 1,
+     "id": "carrion",
+     "version": "${version}",
+     "name": "Carrion",
+     "description": "The river will run red blah blah blah",
+     "authors": [
+          "AcoYT"
+     ],
+     "license": "ARR",
+     "icon": "assets/carrion/icon.png",
+     "environment": "*",
+     "entrypoints": {
+          "main": [
+               "net.acoyt.carrion.impl.Carrion"
+          ],
+          "client": [
+               "net.acoyt.carrion.impl.CarrionClient"
+          ],
+          "fabric-datagen": [
+               "net.acoyt.carrion.data.CarrionDatagen"
+          ],
+          "terrablender": [
+               "net.acoyt.carrion.impl.Carrion"
+          ]
+     },
+     "accessWidener": "carrion.accesswidener",
+     "mixins": [
+          "carrion.mixins.json"
+     ],
+     "depends": {
+          "fabricloader": ">=0.15.11",
+          "minecraft": "~1.21.1",
+          "java": ">=21",
+          "fabric-api": "*",
+          "acornlib": "*",
+          "nitrogen": "*",
+          "terrablender": "*"
+     }
+}

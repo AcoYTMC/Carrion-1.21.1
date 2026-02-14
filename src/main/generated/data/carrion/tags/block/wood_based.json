@@ -1,0 +1,20 @@
+{
+     "values": [
+          "#minecraft:leaves",
+          "#minecraft:logs",
+          "#minecraft:all_signs",
+          "#minecraft:wooden_buttons",
+          "#minecraft:wooden_doors",
+          "#minecraft:wooden_fences",
+          "#minecraft:wooden_pressure_plates",
+          "#minecraft:wooden_slabs",
+          "#minecraft:wooden_stairs",
+          "#minecraft:campfires",
+          "#carrion:wooden_functional",
+          "minecraft:mangrove_roots",
+          "minecraft:chorus_flower",
+          "minecraft:chorus_plant",
+          "minecraft:cactus",
+          "minecraft:bamboo"
+     ]
+}

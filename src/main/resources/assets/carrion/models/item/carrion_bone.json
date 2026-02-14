@@ -1,0 +1,6 @@
+{
+     "parent": "item/bone",
+     "textures": {
+          "layer0": "carrion:item/carrion_bone"
+     }
+}

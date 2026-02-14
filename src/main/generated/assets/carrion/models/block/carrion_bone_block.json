@@ -1,0 +1,7 @@
+{
+     "parent": "minecraft:block/cube_column",
+     "textures": {
+          "end": "carrion:block/carrion_bone_block_top",
+          "side": "carrion:block/carrion_bone_block"
+     }
+}

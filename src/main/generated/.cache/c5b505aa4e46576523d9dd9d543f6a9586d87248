@@ -1,0 +1,12 @@
+// 1.21.1	2025-12-17T16:19:01.7730455	Carrion/Model Definitions
+c571051b371d4e1960cbdf5b448a2c09e16bb7e6 assets\carrion\blockstates\carrion_flesh.json
+9fb7dc046b6bccfc8dfe33fd074603a35671c2d9 assets\carrion\models\block\carrion_flesh.json
+568b81b44e86481580263bdd87e445aacb4ef846 assets\carrion\models\item\carrion_flesh.json
+892e9ed586f1f27e9e2f4909afad9e79f5bb9fbb assets\carrion\models\item\carrion_lantern.json
+4cba64ec186952d24ae71ea87c73b5ee23e26a67 assets\carrion\models\block\carrion_bone_block_horizontal.json
+5ce7de4be69a421331a4999ec74cf7d13008ac6a assets\carrion\models\item\carrion_cleaver.json
+4edc59c93d7b2940fe6528c856fe08e9a58e26e1 assets\carrion\models\item\carrion_scythe.json
+89199d566065bd2b730bf435e6ea00d4b390433e assets\carrion\blockstates\carrion_bone_block.json
+c1df4231254b9a13313ff12bcbed6078b7357983 assets\carrion\models\item\carrion_bone_block.json
+3721f20248d2e3fba739d1c5516fb3a8b862cf17 assets\carrion\models\block\carrion_bone_block.json
+9bac9b84d8b1c091be94f89a12596802897ee5f0 assets\carrion\models\item\carrion_ingot.json

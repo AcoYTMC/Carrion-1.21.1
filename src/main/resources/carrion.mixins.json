@@ -1,0 +1,16 @@
+{
+     "required": true,
+     "package": "net.acoyt.carrion.mixin",
+     "compatibilityLevel": "JAVA_21",
+     "mixins": [
+          "PlayerEntityMixin"
+     ],
+     "client": [
+          "client.CreativeInventoryScreenMixin",
+          "client.ItemRendererMixin",
+          "client.ModelLoaderMixin"
+     ],
+     "injectors": {
+          "defaultRequire": 1
+     }
+}

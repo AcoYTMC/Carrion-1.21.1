@@ -1,0 +1,34 @@
+{
+     "variants": {
+          "facing=east": {
+               "model": "carrion:block/carrion_wall_lantern",
+               "x": 0,
+               "y": 90
+          },
+          "facing=north": {
+               "model": "carrion:block/carrion_wall_lantern",
+               "x": 0,
+               "y": 0
+          },
+          "facing=south": {
+               "model": "carrion:block/carrion_wall_lantern",
+               "x": 0,
+               "y": 180
+          },
+          "facing=west": {
+               "model": "carrion:block/carrion_wall_lantern",
+               "x": 0,
+               "y": 270
+          },
+          "facing=up": {
+               "model": "carrion:block/carrion_ceiling_lantern",
+               "x": 0,
+               "y": 0
+          },
+          "facing=down": {
+               "model": "carrion:block/carrion_lantern",
+               "x": 0,
+               "y": 0
+          }
+     }
+}

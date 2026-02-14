@@ -1,0 +1,21 @@
+{
+     "values": [
+          "#c:barrels/wooden",
+          "#c:bookshelves",
+          "#c:chests/wooden",
+          "#minecraft:beds",
+          "minecraft:cartography_table",
+          "minecraft:fletching_table",
+          "minecraft:smithing_table",
+          "minecraft:crafting_table",
+          "minecraft:composter",
+          "minecraft:lectern",
+          "minecraft:loom",
+          "minecraft:redstone_torch",
+          "minecraft:soul_torch",
+          "minecraft:torch",
+          "minecraft:note_block",
+          "minecraft:jukebox",
+          "minecraft:crafter"
+     ]
+}
